@@ -1,5 +1,14 @@
 <!--12a. Create a variable called 'add' and save a function inside. This
-function will console.log(2 + 3); Run the function twice.-->
+function will console.log(2 + 3); Run the function twice.
+
+12b. Continuing from exercise 12a, create a function runTwice(fun) that
+takes a function (as a parameter) and runs it twice.
+· runTwice(function() {console.log('12b'); }); => console.log('12b') twice
+. runTwice(add); => console.log(5) twice
+
+12c. Create the button below. When clicking the button, after 1 second,
+the text inside the button changes to 'Finished!'.
+(Hint: use setTimeout() and the DOM)-->
 
 <!DOCTYPE html>
 <html>
@@ -7,7 +16,30 @@ function will console.log(2 + 3); Run the function twice.-->
         <title>Lesson 12a</title>
     </head>
     <body>
+        <button class="button_1" onclick="
+            setTimeout(function() {
+                let button = document.querySelector('.button_1');
+                button.innerHTML = 'Finished!';
+                //document.querySelector('.button_1').innerHTML = 'Finished!'; Esto es simnplificar las dos líneas anteriores.
+            }, 1000); 
+            ">Start</button>
         <script>
+            let add = function addFunction() {
+                console.log(2 + 3)
+            }
+
+            add()
+            add()
+
+            function runTwice(fun) {
+                fun();
+                fun();
+            }
+            
+            runTwice(add)
+            runTwice(function() {
+                console.log('12b')
+            })
 
         </script> 
     </body>
