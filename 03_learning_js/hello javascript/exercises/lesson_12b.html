@@ -1,0 +1,29 @@
+<!--12h. Continuing from 12g, instead of displaying "(2) New messages" every
+time, save the number of messages in a variable: let messages = 2;
+. Use the number in the variable to determine what title to display.
+. Create 2 buttons 'Add' / 'Remove' that increase / decrease the
+'messages' variable by 1.-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Lesson 12a</title>
+    </head>
+    <body>
+        <script>
+            let message = false;
+
+            setInterval(function() {
+
+                if (message) {
+                    document.title = 'App';
+                    message = false;
+                } else {
+                    document.title = '(2) New messages';
+                    message = true;
+                }
+
+            }, 1000);
+        </script> 
+    </body>
+</html>
