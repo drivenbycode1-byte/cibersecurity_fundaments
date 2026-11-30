@@ -191,3 +191,5 @@ remainder operator = podemos calcular lo que queda, el resto, después de una di
 
 Anonymous function = es una función sin un nombre
 Hoisting = Significa que podemos llamar a la función antes de crear el código
+Arrow Function = () => {} esto es lo mismo que poner:
+Arrow Function = funtion() {}

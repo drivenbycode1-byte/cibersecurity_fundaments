@@ -123,3 +123,4 @@ Advanced Functions
 - setInterval()
 - clearInterval()
 - forEach
+- arrowFuntion = () => {}

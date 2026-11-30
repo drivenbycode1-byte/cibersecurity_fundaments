@@ -61,7 +61,27 @@
       });  // forEach toma todos los valores del parámetro value, en este caso.
       // también podemos darle a esta función un segundo parámetro que nos de los índices
 
+      const regularFunction = function(param, param2) {
+        console.log('hello');
+        return 5;
+      };
 
+      const arrowFunction = (param, param2) => {
+        console.log('hello');
+        return 5;
+      }
+      arrowFunction();
+      regularFunction();
+
+      const oneParam = param => {
+        console.log(param + 1);
+      };
+      oneParam(2);
+
+      const oneLine = () => 2 + 3; //one line arrow funtion
+      console.log(oneLine());
+
+      
     </script>
   </body>
 </html>
