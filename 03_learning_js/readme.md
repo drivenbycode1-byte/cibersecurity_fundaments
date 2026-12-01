@@ -124,3 +124,5 @@ Advanced Functions
 - clearInterval()
 - forEach
 - arrowFuntion = () => {}
+- .addEventListener()
+- .removeEventListener()
