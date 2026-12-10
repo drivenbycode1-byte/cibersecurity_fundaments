@@ -1,0 +1,220 @@
+<!--12j. Create an arrow function called 'multiply' that takes 2 numbers,
+multiplies them together, and returns the result.
+. multiply(2, 3) => 6
+. multiply(7, 10) => 70
+
+12k. Continuing from exercise 12j, write the arrow function on one line (if
+you already did this, skip this exercise).
+
+12l. Create a function countPositive(nums) that takes an array of
+numbers and returns how many numbers in the array are greater
+than 0. Create this function using .forEach() instead of a loop.
+. countPositive([1, -3, 5]) => 2
+. countPositive([-2,3, -5, 7, 10]) => 3
+
+12m. Create a function addNum(array, num) that takes an array of
+numbers and returns an array where each number is increased
+by 'num'. Create this function using .map() instead of a loop.
+· addNum([1, 2, 3], 2) => [3, 4, 5]
+. addNum([-2, -1, 0, 99], 2) => [0, 1, 2, 101]
+Bonus: try to use the one-line shortcut in your solution.
+
+12n. Create a function removeEgg(foods) that takes an array of strings
+and returns an array where the string 'egg' is removed. Create this
+function using .filter() instead of a loop.
+· removeEgg(['egg', 'apple', 'egg', 'egg', 'ham']) => ['apple', 'ham']
+
+12o. Update exercise 12n to only remove the first 2 eggs from the array.
+Again, use .filter() instead of a loop.
+· removeEgg(['egg', 'apple', 'egg', 'egg', 'ham']) => ['apple', 'egg', 'ham']
+
+12p. Go back to the earlier exercises in lesson 12 (12c - 12i) and switch the
+code to use arrow functions. (When passing a function into another
+function, use arrow functions. Otherwise, you can use either syntax.)
+
+12q. Go back to the earlier exercises in lesson 12 (12c - 12i) and instead of
+using onclick=" ... ", switch the code to use .addEventListener('click', ... )-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Lesson 12c</title>
+    </head>
+    <body>
+
+        <button class="js-button">Start</button>
+        <button class="js-button-1">Start</button>
+        <button class="js-button-2">Add to cart</button>
+        <p class="js-message"></p>
+
+        <button class="js-button-3">Add to cart</button>
+        <p class="js-message-1"></p>
+
+        <button onclick="messages1++; displayNotification();">Add</button>
+        <button onclick="
+            if (messages1 > 0) {
+                messages1--;
+                if (messages1 === 0) {
+                stopNotification();
+                }
+            }
+        ">Remove</button>
+
+
+        <script>
+            let multiply = (a, b) => {
+                const multi = a * b;
+                console.log(multi);
+                return multi;
+            };
+            
+            multiply(2, 3);
+            multiply(7, 10);
+
+            let multiply_1 = (a, b) => a * b; // Versión simplificada. Después del arrow, como solo hay un return, no es necesario dejarlo porque el arrofuntion lo asume
+
+            console.log(multiply_1(5, 8));
+            console.log(multiply_1(9, 5));
+
+            function countPositive(nums) {
+                let positivos = 0;
+                nums.forEach((num) => { //"Para cada elemento de nums, guárdalo temporalmente en num y ejecuta el código."
+                    if (num > 0) {
+                        positivos++
+                    }
+                });
+                return positivos;
+            };
+
+            console.log(countPositive([1, -3, 5]));
+            console.log(countPositive([-2, 3, -5, 7, 10]));
+
+            function addNum(array, num) {
+                return array.map((value) => value + num);
+            };
+
+            console.log(addNum([1, 2, 3], 2));
+            console.log(addNum([-2, -1, 0, 99], 2));
+
+            function removeEgg(foods) {
+                return foods.filter((food) => {
+                    return food !== 'egg'
+                    }
+                );
+            };
+
+            console.log(removeEgg(['egg', 'apple', 'egg', 'egg', 'ham']));
+
+            function removeEgg1(foods) {
+                let eggsRemoved = 0;
+                return foods.filter((food) => {
+                    if (food === 'egg' && eggsRemoved < 2) {
+                        eggsRemoved++;
+                        return false;
+                    }
+                    return true;
+                });
+            }
+
+            console.log(removeEgg1(['egg', 'apple', 'egg', 'egg', 'ham']));
+
+
+
+
+
+            function updateButton() {
+                const button = document.querySelector('.js-button');
+
+                setTimeout(function() {
+                    button.innerHTML = 'Finished!';
+                }, 1000);
+            }
+
+            document.querySelector('.js-button').addEventListener('click', function() {updateButton();});
+
+            function updateButton1() {
+                const button = document.querySelector('.js-button-1');
+                
+                button.innerHTML = 'Loading...';
+                setTimeout(function() {
+                button.innerHTML = 'Finished!';
+                }, 1000);
+            }
+
+            document.querySelector('.js-button-1').addEventListener('click', function() {updateButton1();});
+
+            function displayMessage() {
+                const messageElement = document.querySelector('.js-message');
+                messageElement.innerHTML = 'Added';
+
+                setTimeout(function() {
+                messageElement.innerHTML = '';
+                }, 2000);
+            }
+
+            document.querySelector('.js-button-2').addEventListener('click', function() {displayMessage();});
+
+            let timeoutId;
+
+            function displayMessage1() {
+                const messageElement = document.querySelector('.js-message-1');
+                messageElement.innerHTML = 'Added';
+                clearTimeout(timeoutId);
+
+                timeoutId = setTimeout(function() {
+                messageElement.innerHTML = '';
+                }, 2000);
+            }
+
+            setInterval(function() {
+                if (document.title === 'App') {
+                document.title = '(2) New messages';
+                } else {
+                document.title = 'App';
+                }
+            }, 1000);
+
+            let messages = 2;
+
+            setInterval(function() {
+                if (document.title === 'App') {
+                document.title = `(${messages}) New messages`;
+                } else {
+                document.title = 'App';
+                }
+            }, 1000);
+
+            document.querySelector('.js-button-3').addEventListener('click', function() {displayMessage1();});
+
+            let messages1 = 2;
+            let intervalId;
+            let isDisplayingNotification;
+            displayNotification();
+
+            function displayNotification() {
+                if (isDisplayingNotification) {
+                return;
+                }
+
+                isDisplayingNotification = true;
+
+                intervalId = setInterval(function() {
+                if (document.title === 'App') {
+                    document.title = `(${messages1}) New messages`;
+                } else {
+                    document.title = 'App';
+                }
+                }, 1000);
+            }
+
+            function stopNotification() {
+                isDisplayingNotification = false;
+
+                clearInterval(intervalId);
+                document.title = 'App';
+            }
+
+
+        </script>
+    </body>
+</html>

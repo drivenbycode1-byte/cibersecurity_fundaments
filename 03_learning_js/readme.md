@@ -126,3 +126,5 @@ Advanced Functions
 - arrowFuntion = () => {}
 - .addEventListener()
 - .removeEventListener()
+- .filter()
+- .map()
