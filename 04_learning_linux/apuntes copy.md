@@ -1,0 +1,45 @@
+-- ============================================
+-- LINUX
+-- Autor: Diego Silva
+-- Fecha: 2026-12-11
+-- ============================================
+
+Este repositorio contiene apuntes de fundamentos, mis prácticas y material de estudio de Linux como parte de mi ruta hacia ciberseguridad y análisis de datos.
+
+## Contenido
+
+Sistema Operativo
+
+Un programa o conjunto de programas de un sistema informatico que administra recursos fisicos (hardware), protocoles de ejecucion (software), interfaz de usuario.
+
+Parrot OS o Kali
+- Quería comenzar usando Parrot Os para aprender a usar Linux por ser más flexible y amigable según comentarios pero decidí comenzar con Kali. Veremos comómo me va.
+- Entender que Kali es el Kernel, Debian es el sistema operativo y Kali Linux usa Debian para crearse.
+- Estoy instalando Kali Linux en una máquina virtual. Instalé VMWQare haciéndome un usuario en Broadcom.
+- Abrí una nueva máquina virtual en VMWare y seleccioné: Other Linux 6.x kernel 64-bit. Esto significa que linux es el kernel, como lo es NT Windows para windows. NT significa New Technology. Entonces Linux es el Kernel:
+- Kernel es el núcleon que administra memoria ram, tiempo de CPU, discos, dispositivos conectados y comuncacíon entre hardware y software.
+- CPU (Central Processing Unit) es el procesador y GPU (Graphics Processing Unit) es la tarjeta gráfica.
+- RAM (Random Access Memory): Guarda lo que estoy usando ahora.
+- Processor	Intel(R) Core(TM) i9-14900K, 3200 Mhz, 24 Core(s), 32 Logical Processor(s)
+- 24 núcleos = multitarea, 24 cosas a la vez.
+- 32 hilos (thread) = flujo de tareas que pueden enviarse a los núcleos
+- EN la configurción le di dos procesadores y dos cores. Esto recordar que es virtual, en la realidad solo tengo un procesador con  24 nucleos pero si pusiera 2 procesadores VMWare lo entiende como dos CPUs diferentes.
+*Es importante entender que esta ram y estos núcleos que le estoy dando solo serán ocupados cuando la máquina virtual sea usado. cuando no abra la app no estrán suados.
+
+- Mi router de internet reparte direcciones a todos los dispositivos de mi casa. Con NAt cali se esconde dentro de Windows, pero usamos Bridged para que Windows se puede comunicar con Kali como dos máquinas diferentes, leer el ping al escanear y que la ip aparezca y no termine en x.x.
+- DHCP ws un protocolo de internet que asigna automáticamente direcciones IP, el servidor suele ser un router
+
+Kali Linux
+- sigo configurando Kali Linux. En este momento entré a la terminal con sudo su y me pidió credenciales para ingresar a root
+- apt update = muestra lista nueva de paquetes.
+- apt full-upgrade = instala esos paquetes
+- después seguimos con apt autoremove
+- comienzo instalando este comando:
+-> apt install build-essential git vim libxcb1-dev libxcb-util0-dev libxcb-ewmh-dev libxcb-randr0-dev libxcb-icccm4-dev libxcb-keysyms1-dev libxcb-xinerama0-dev libxcb-xkb-dev libasound2-dev libxcb-xtest0-dev libxcb-shape0-dev
+- después instalo dos repositorios que son clones:
+-> git clone https://github.com/baskerville/bspwm.git
+-> git clone https://github.com/baskerville/sxhkd.git
+- y después hago make con cd bspwm/ y después un sudo make install, lo mismo con cd sxhkd.
+- bspwm = gestor de ventanas que utiliza la partición binaria organiando ventanas.\
+- sxhkd = configuuración de teclas de acceso rápido
+
