@@ -21,3 +21,8 @@ Sistema Operativo
 - sudo make install
 - bspwn
 - sxhkd
+- cat
+- grep
+- -E
+- nano
+- mkdir

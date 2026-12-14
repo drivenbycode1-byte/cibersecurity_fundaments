@@ -42,4 +42,18 @@ Kali Linux
 - y después hago make con cd bspwm/ y después un sudo make install, lo mismo con cd sxhkd.
 - bspwm = gestor de ventanas que utiliza la partición binaria organiando ventanas.\
 - sxhkd = configuuración de teclas de acceso rápido
+- cat + nombre de archivo nos sirve para ver la información que tiene el archivo seleccionado.
+- grep nos ayuda a encontrar texto que coincida y -E nos sirve para usar dos o más texto que queramos buscar como  | -E "bspwm,sxhkd"
+
+Mi Entorno:
+- Win + Enter = Ejecutar la kitty
+- Win + shift + q/r = quit/restart bspwm
+- Win + q = es para cerar un proceso al seleccionar una ventana
+- Win + flechas = Seleccionar el foco
+- Win + ctrl + alt + flechas = mostrar el foco, como una preview
+- super + ctrl + alt + space = cancelar la preselección
+- super + shift + {Left,Down,Up,Right} = mueve la ventana flotante
+- super + alt + {Left,Down,Up,Right} = redimensiona la ventana flotante
+- Nano, para crear archivo, mkdir crear directorio
+
 
