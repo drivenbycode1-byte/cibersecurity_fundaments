@@ -26,3 +26,10 @@ Sistema Operativo
 - -E
 - nano
 - mkdir
+- compaudit
+- polybar
+- picom
+- rofi
+- ZSH
+
+Comandos de Linux

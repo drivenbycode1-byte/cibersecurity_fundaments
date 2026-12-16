@@ -55,5 +55,46 @@ Mi Entorno:
 - super + shift + {Left,Down,Up,Right} = mueve la ventana flotante
 - super + alt + {Left,Down,Up,Right} = redimensiona la ventana flotante
 - Nano, para crear archivo, mkdir crear directorio
+- compaudit = nos muestra los posibles archivos inseguros
+*Instalé kitty pero no recuerdo porqué, RECORDAR estudiarlo
+- ahora voy a instalar Polybar, Picom y Rofi
+- Polybar = barra de tareas personalizables
+- Picom = transparencias, sombreados, difuminados
+- Rofi = conmutador de aplicacionees y vrntanas, lanza apps rapidamente --> para cuando uso win + d lanza una ventana
+- cualquier cambio realizado en sxhkd, hay que poner Win + Esc
+- Continué con más congifuraciones pero dejaré un notepad para anotar los atajos
+- Pues entonces instalé:
+    - Kitty para la terminal.
+    - Rofi para abrir aplicaciones.
+    - Picom para renderizar las ventanas y darle efecto y sincroniación visual.
+    - Bspwm par organizar posición y tamaño de las ventanas.
+    - sxhkd es el demonio para definir los atajos de teclado y ratón
+
+Fuentes, Kitty, Feh
+- Hacknerd Font funcionan todos sus íconos con powerlevel10k que lo isntalaremos en zsch
+*Para cambiar tamaño de pantalla en termninal: xrandr --output Virtual-1 --mode 2560x1600
+
+- instalamos también un color.ini y un kitty.conf.
+- ahora vamos con feh que e sun  visor
+
+Polybar
+- ANtges instalamos imamagick para ver imagen sin visualizadr si no que directo de la consola con kitty +kitten icat [nombre del archivo]
+
+Blur & Picom
+
+Zsh
+- ya viene por defecto en Kali pero instaleremos plugins
+- instal.e plugins ocmo autocomlete, autosuggestion, sintax highlights, modern completetion system, 
+
+instalando Batcat y Lsd
+- Nos sirve para dejar , colorear, destacar con ls y con cat
+
+Configurando Polybar
+- Pusimos barras que nos dirán la ip nuestra, la ip de HTB y el la ip target.
+
+Configuración e integración de NVchad en Neovim
+
+=== Comandos de Linux ===
+
 
 
