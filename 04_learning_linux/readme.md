@@ -33,3 +33,36 @@ Sistema Operativo
 - ZSH
 
 Comandos de Linux
+- whoami
+- id
+- cat
+- which
+- echo
+- /
+- ~, ~/, ~/.
+- | 
+- grep 
+- command -v
+- pwd
+- ls
+- -l
+- cd
+- echo $PATH
+- echo $HOME
+- echo $DHELL
+- $
+
+Cnotrol de flujo
+- ;
+- &&
+- $?
+- ||
+- stderr
+- >
+- /dev/null
+- 2>&1
+- &>
+- .. &
+- & disown
+
+Descriptores de archivo

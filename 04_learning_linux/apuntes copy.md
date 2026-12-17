@@ -96,5 +96,10 @@ Configuración e integración de NVchad en Neovim
 
 === Comandos de Linux ===
 
+- se encontrarán en hoja linux_command_basics
 
+=== Control del flujo stderr-stdout, operadores y procesos en segundo plano ===
+- en md
+
+=== Descriptores de archivo ===
 
