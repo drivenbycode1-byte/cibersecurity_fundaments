@@ -13,7 +13,7 @@ si hacemos cat /etc/host > /dev/null 2>&1 hacemos que el outmput tambpoco salga 
 Ojo que esto cat /etc/host > /dev/null 2>&1 = cat /etc/host &>/dev/null 
 .. & = si ejecutamos un procesos y terminamos con &, este proceso se aplciará en segundo plano y podremos seguir usango la terminal
 & disown = el proceso ejecutado no dependerá de la terminal o de la consola
-En Linux, cada programa tiene 3 flujos predefinidos:
+En Linux, cada programa/proceso tiene 3 flujos predefinidos o DESCRIPTORES E ARVHICO:
 0 = STDIN (Standard Input) → Entrada (lo que tú escribes)
 1 = STDOUT (Standard Output) → Salida normal (resultados)
 2 = STDERR (Standard Error) → Salida de errores (mensajes de error)
