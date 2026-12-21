@@ -66,3 +66,18 @@ Cnotrol de flujo
 - & disown
 
 Descriptores de archivo
+- exec
+- exec 3<> file
+- file
+- <
+- >
+- >&3
+- exec 3>&- 
+- exec 8>&5
+- exec 8>&5-
+
+Permisos
+- touch
+- nano
+- echo "hola" > file.txt
+- echo "hola" >> file.txt
