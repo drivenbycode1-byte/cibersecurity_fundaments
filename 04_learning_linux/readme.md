@@ -76,8 +76,16 @@ Descriptores de archivo
 - exec 8>&5
 - exec 8>&5-
 
-Permisos
+Lectura Permisos
 - touch
 - nano
 - echo "hola" > file.txt
 - echo "hola" >> file.txt
+- rm
+- d
+- .
+- rwx
+- -
+- cat /etc/shadow
+
+Asignación Permisos
