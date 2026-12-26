@@ -100,3 +100,6 @@ Asignación Permisos
 - chown
 - su
 - usermod -aG
+
+Permisos Octales
+- 0 al 7
