@@ -89,3 +89,14 @@ Lectura Permisos
 - cat /etc/shadow
 
 Asignación Permisos
+- chmod
+- -r
+- rm
+- rmdir
+- chgrp
+- useradd
+- useradd diego -s /bin/bash -d /home/diego
+- passwd
+- chown
+- su
+- usermod -aG
