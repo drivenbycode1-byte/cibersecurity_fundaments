@@ -19,7 +19,7 @@ con chmod hacemos los permisos octales, por ejemplo: chmod 755 Descargas/script.
 con useradd agregamos usuario, idealmente hacerlo con -s para la shell y -d para asignarle directorio
 
 chown = cambia el usuario propietario del archivo chown kali archivo.txt
-podemos usar almismo tiempo el cambio de dueno y usauario chown kali:pentest herramienta.sh
+podemos usar almismo tiempo el cambio de dueno y grupo chown kali:pentest herramienta.sh
 
 sudo usermod -aG perros diego = aquí estamos agregando al usuario diego al grupo perros desde el usuraio que no es root por eso usamos sudo, 
 si ya estamos en root soolo hacemos usermod -aG perros diego
