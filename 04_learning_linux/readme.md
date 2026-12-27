@@ -103,3 +103,12 @@ Asignación Permisos
 
 Permisos Octales
 - 0 al 7
+
+Chattr & lsattr
+- f
+- lsattr
+- chattr + / - / =
+- +i
+- -V
+
+SUID & SGID
