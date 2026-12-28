@@ -112,3 +112,5 @@ Chattr & lsattr
 - -V
 
 SUID & SGID
+- xargs
+- chmod 4755 / chmod u+s
