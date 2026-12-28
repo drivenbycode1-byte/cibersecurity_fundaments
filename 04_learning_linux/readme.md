@@ -114,3 +114,14 @@ Chattr & lsattr
 SUID & SGID
 - xargs
 - chmod 4755 / chmod u+s
+
+Capabilities
+- getcap
+- getcap -r / 2>/dev/null
+- setcap cap_setuid+ep /usr/bin/python3.14
+- sudo setcap -r /usr/bin/python3.14
+- SUID
+- UID
+- CAP_SETUID
+
+Estructura del Directorio del Sistema
