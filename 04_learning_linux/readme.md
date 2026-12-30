@@ -125,3 +125,25 @@ Capabilities
 - CAP_SETUID
 
 Estructura del Directorio del Sistema
+- /
+- /bin
+- /sbin
+- /boot
+- /etc
+- /home
+- /root
+- /dev
+- /proc
+- /sys
+- /media
+- /opt
+- /srv
+- /tmp
+- /var
+- /usr
+- /lib
+- /lib64
+- /lost+found
+- /mnt
+
+baschrc & zshrc
