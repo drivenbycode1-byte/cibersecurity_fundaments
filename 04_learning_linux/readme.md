@@ -147,3 +147,15 @@ Estructura del Directorio del Sistema
 - /mnt
 
 baschrc & zshrc
+- .
+- rm -r .
+- hostname
+- hostname -i
+- hostname -I
+- ip a
+- IFCONFIG
+- awk
+- ❯ hostname -I | awk '{print $1}'
+- ❯ hostname -I | cut -d ' ' -f 1
+- $()
+- ~/
