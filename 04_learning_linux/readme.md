@@ -174,3 +174,22 @@ Tmux
 - tmux list-sessions
 - tmux attach
 - tmux attach -t Session
+
+Búsqueda a nivel de Sistema
+- find
+- find / -name passwd 2>/dev/null
+- find / -name passwd 2>/dev/null | xargs ls -l
+- find / -perm -4000 2>/dev/null 
+- find / -group c1pherv0id 2>/dev/null
+- find / -group c1pherv0id -type d 2>/dev/null
+- find / -group c1pherv0id -type f 2>/dev/null
+- find / -user root -writable 2>/dev/null
+- find / -user root -executable 2>/dev/null
+- find / -user root -executable -type f 2>/dev/null
+- find / -name dex\* 2>/dev/null
+- find / -name \*exdum\* 2>/dev/null
+- find / -name dex\*.sh 2>/dev/null
+
+Scripts en Bash
+
+
