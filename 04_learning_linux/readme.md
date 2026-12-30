@@ -167,3 +167,10 @@ Upgrade
 - apt upgrade *****
 - systemctl is-system-running
 - sudo dpkg --audit
+
+Tmux
+- apt search tmux
+- tmux new -s Academia
+- tmux list-sessions
+- tmux attach
+- tmux attach -t Session
