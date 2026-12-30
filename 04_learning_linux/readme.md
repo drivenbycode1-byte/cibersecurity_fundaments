@@ -159,3 +159,11 @@ baschrc & zshrc
 - ❯ hostname -I | cut -d ' ' -f 1
 - $()
 - ~/
+
+Upgrade
+- sudo apt update && sudo apt full-upgrade -y
+- apt update
+- apt list --upgradable
+- apt upgrade *****
+- systemctl is-system-running
+- sudo dpkg --audit
