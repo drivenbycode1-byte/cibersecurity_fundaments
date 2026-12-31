@@ -190,6 +190,22 @@ Búsqueda a nivel de Sistema
 - find / -name \*exdum\* 2>/dev/null
 - find / -name dex\*.sh 2>/dev/null
 
-Scripts en Bash
+Intro Scripts en Bash
+- head
+- tail
+- awk
+- FS=""
+- cut
+- -f
+- -d
+- tr
+- -e
+- \n
 
-
+Disk Space
+- free -h
+- df -h
+- df -h /
+- lsblk
+- htop
+- du -sh carpeta/
