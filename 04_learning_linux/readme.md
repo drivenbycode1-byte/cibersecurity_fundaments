@@ -164,6 +164,7 @@ Upgrade
 - sudo apt update && sudo apt full-upgrade -y
 - apt update
 - apt list --upgradable
+- apt -s full-upgrade
 - apt upgrade *****
 - systemctl is-system-running
 - sudo dpkg --audit
@@ -209,3 +210,5 @@ Disk Space
 - lsblk
 - htop
 - du -sh carpeta/
+
+SSH

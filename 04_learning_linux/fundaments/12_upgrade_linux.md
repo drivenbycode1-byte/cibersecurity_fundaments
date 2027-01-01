@@ -10,6 +10,8 @@ apt full-upgrade	  Actualiza los paquetes instalados y resuelve cambios de depen
 apt update = para actualizar sistema
 apt list --upgradable = ver packetes que pueden actualziarse
 
+apt -s full-upgrade = La opción -s significa simulate (simular). Así podrás revisar qué paquetes se instalarían, actualizarían o eliminarían.
+
 apt upgrade = IMPORTANTE  >> puede joder el sistema
 Este comando actualiza paquetes, pero no elimina paquetes existentes para resolver dependencias.
 Como Kali es una distribución rolling release, algunas actualizaciones necesitan reemplazar paquetes o modificar dependencias.
