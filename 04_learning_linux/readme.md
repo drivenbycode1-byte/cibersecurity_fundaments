@@ -212,3 +212,7 @@ Disk Space
 - du -sh carpeta/
 
 SSH
+- sudo ss -tlnp
+- ping 
+- ping -c 1 bandit.labs.overthewire.org
+- ssh
