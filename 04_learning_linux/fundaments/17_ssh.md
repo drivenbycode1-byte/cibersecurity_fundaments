@@ -112,5 +112,10 @@ Por ejemplo, un mensaje ICMP.
 En este momento la máquina no esta activa nr un principio pero no significa que esté totalmente inactiva, vamos a comprobarlo con ssh el comando que mediante un suario nos conectaremos @ a un x servidor mediante el puerto 2220=
 
 > ssh bandit0@bandit.labs.overthewire.org -p 2220
-
+-p (número)= puerto
+-p (conraseña) = password
 echo $TERM = aplica echo para ver el valor de term y saber qué terminal se está usansdo
+
+para abrir archivos con comandos especiales, si hacemos cat - solo se queda en escucha (no carga nada), entonces usamos rutas absolutas o desde directorio actual con ./
+
+recordar que si el archivo se llama - linux espera una letra o comando para interpretarlo
